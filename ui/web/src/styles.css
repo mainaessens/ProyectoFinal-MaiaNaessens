@@ -137,7 +137,8 @@ label { display: flex; flex-direction: column; gap: 4px; font-size: .85rem; colo
 .diseno-layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 16px; align-items: start; }
 .diseno-lista { display: flex; flex-direction: column; gap: 6px; padding: 8px; }
 .diseno-layout > .stack { min-width: 0; }
-.diseno-item { color: inherit; display: flex; flex-direction: column; gap: 2px; text-align: left; padding: 8px 10px; border-radius: 8px; background: transparent; border: 1px solid transparent; }
+.diseno-item { color: var(--text); display: flex; flex-direction: column; gap: 2px; text-align: left; padding: 8px 10px; border-radius: 8px; background: transparent; border: 1px solid transparent; }
+.diseno-lista .muted { color: var(--muted); }
 .diseno-item.on { border-color: var(--cedite-turquesa); background: rgba(33, 158, 188, 0.1); }
 .diseno-fila { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 6px; }
 .diseno-img { height: 520px; width: auto; max-width: none; border-radius: 8px; border: 1px solid var(--line); background: #fff; flex: none; }
